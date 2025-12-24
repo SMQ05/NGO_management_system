@@ -1,0 +1,109 @@
+{
+    "donations": [
+        {
+            "id": "don_1",
+            "donorName": "Ahmed Ali",
+            "phone": "03001234567",
+            "amount": 5000,
+            "paymentMethod": "Cash",
+            "category": "Education",
+            "date": "2024-03-01",
+            "receiptUrl": "/receipts/demo1.jpg"
+        },
+        {
+            "id": "don_2",
+            "donorName": "Fatima Bibi",
+            "phone": "03219876543",
+            "amount": 12000,
+            "paymentMethod": "Online",
+            "category": "Health",
+            "projectId": "proj_1",
+            "date": "2024-03-05"
+        }
+    ],
+    "expenses": [
+        {
+            "id": "exp_1",
+            "receiverName": "City Hospital",
+            "contact": "0423555555",
+            "amount": 8000,
+            "paymentMethod": "Bank",
+            "category": "Health",
+            "purpose": "Medicine purchase for camp",
+            "date": "2024-03-02"
+        }
+    ],
+    "projects": [
+        {
+            "id": "proj_1",
+            "name": "Community Water Well",
+            "description": "Installation of deep water well in Tharparkar district.",
+            "category": "Water",
+            "budget": 150000,
+            "startDate": "2024-02-01",
+            "status": "Active",
+            "progress": 40,
+            "phases": [
+                {
+                    "id": "ph_1",
+                    "name": "Site Survey",
+                    "isCompleted": true
+                },
+                {
+                    "id": "ph_2",
+                    "name": "Drilling",
+                    "isCompleted": true
+                },
+                {
+                    "id": "ph_3",
+                    "name": "Pump Installation",
+                    "isCompleted": false
+                },
+                {
+                    "id": "ph_4",
+                    "name": "Testing",
+                    "isCompleted": false
+                }
+            ],
+            "imageUrl": "/projects/well.jpg"
+        },
+        {
+            "id": "proj_2",
+            "name": "School Renovation",
+            "description": "Repairing roof and painting classrooms for Govt Primary School.",
+            "category": "Education",
+            "budget": 500000,
+            "startDate": "2024-01-15",
+            "endDate": "2024-02-28",
+            "status": "Completed",
+            "progress": 100,
+            "phases": [
+                {
+                    "id": "ph_1",
+                    "name": "Material Purchase",
+                    "isCompleted": true
+                },
+                {
+                    "id": "ph_2",
+                    "name": "Construction",
+                    "isCompleted": true
+                },
+                {
+                    "id": "ph_3",
+                    "name": "Painting",
+                    "isCompleted": true
+                }
+            ],
+            "imageUrl": "/projects/school.jpg"
+        }
+    ],
+    "users": [
+        {
+            "id": "u_1",
+            "name": "Super Admin",
+            "email": "admin@alqaim.org",
+            "role": "super_admin",
+            "passwordHash": "secret"
+        }
+    ]
+}
