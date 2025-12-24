@@ -29,6 +29,20 @@ A professional charity management system with admin panel and public website.
 - 🌐 Public Website with Live Donation Form
 - 🔐 Secure Authentication
 
+## Screenshots
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/dashboard.png)
+
+### Categories Management
+![Categories & Sub-Categories](screenshots/categories.png)
+
+### Financial Reports
+![Financial Reports](screenshots/reports.png)
+
+### Admin Login
+![Admin Login](screenshots/login.png)
+
 ## Tech Stack
 - Next.js 14 (App Router)
 - TypeScript
